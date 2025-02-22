@@ -1,4 +1,4 @@
-# FHIR GRaphQL
+# cryptozombies
 
 ## Motivation
 
