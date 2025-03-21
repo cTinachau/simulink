@@ -1,4 +1,4 @@
-# asip
+# colorkt
 
 ## Motivation
 
