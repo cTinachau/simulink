@@ -1,4 +1,4 @@
-# colorkt
+# simulink
 
 ## Motivation
 
